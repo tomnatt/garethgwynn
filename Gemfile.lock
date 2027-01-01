@@ -86,7 +86,7 @@ DEPENDENCIES
   simple-rss
 
 RUBY VERSION
-   ruby 3.3.5p100
+  ruby 3.4.13
 
 BUNDLED WITH
-   2.4.5
+  4.1.4
