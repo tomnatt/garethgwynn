@@ -6,7 +6,7 @@ class ConsumeRss < Liquid::Tag
     super
 
     text.strip!
-    if text =~ URI::DEFAULT_PARSER.regexp[:ABS_URI]
+    if text =~ URI::RFC2396_PARSER.regexp[:ABS_URI]
       URI.open(text) do |rss|
         @feed = SimpleRSS.parse(rss).items
       end
